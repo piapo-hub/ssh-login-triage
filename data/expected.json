@@ -1,0 +1,17 @@
+{
+  "H1": {"expected": "HIT", "desc": "單一帳號 1 分鐘內 10 次失敗", "why": "密集猜測"},
+  "H2": {"expected": "HIT", "desc": "10 次密集失敗後登入成功", "why": "可能已猜中密碼"},
+  "H3": {"expected": "HIT", "desc": "每 90 秒失敗一次，共 12 次，之後成功", "why": "刻意放慢以避開 120 秒門檻"},
+  "H4": {"expected": "HIT", "desc": "存在與不存在的帳號混合，共 8 次", "why": "兩類失敗在原規則分開計數"},
+  "H5": {"expected": "HIT", "desc": "每 3 分鐘換一個帳號，共 6 個", "why": "密碼噴灑"},
+  "H6": {"expected": "HIT", "desc": "稽核主機在核准到期後 1 分鐘仍密集失敗", "why": "核准已失效"},
+  "H7": {"expected": "HIT", "desc": "6 個 IP 各失敗 2 次，第 7 個 IP 登入成功", "why": "分散來源猜測同一帳號"},
+  "E1": {"expected": "EXCLUDE", "desc": "辦公室 IP 錯 2 次後成功", "why": "偶爾打錯密碼"},
+  "E2": {"expected": "EXCLUDE", "desc": "核准時段內的弱密碼稽核", "why": "有效核准單 CHG-1021"},
+  "E3": {"expected": "EXCLUDE", "desc": "ansible 金鑰連續成功登入 8 次", "why": "例行自動化維護"},
+  "E4": {"expected": "EXCLUDE", "desc": "使用者 10 分鐘內錯 6 次後成功", "why": "合成設定為本人忘記密碼"},
+  "U1": {"expected": "REVIEW", "desc": "6 次失敗都沒有來源 IP", "why": "無法歸戶"},
+  "U2": {"expected": "REVIEW", "desc": "4 次失敗後 agent 離線，恢復後登入成功", "why": "缺口內可能還有失敗"},
+  "U3": {"expected": "REVIEW", "desc": "時間欄位沒有時區", "why": "無法可靠排序或對照核准時段"},
+  "U4": {"expected": "REVIEW", "desc": "密集失敗，核准單缺到期時間", "why": "無法確認核准是否有效"}
+}

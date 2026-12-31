@@ -1,0 +1,2 @@
+approval_id,agent,srcip,valid_from,valid_until,approver,purpose
+CHG-1021,SRV01,198.51.100.20,2026-12-21T00:30:00+00:00,2026-12-21T00:59:00+00:00,soc-lead,弱密碼稽核

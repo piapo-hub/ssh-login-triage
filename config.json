@@ -1,0 +1,10 @@
+{
+  "dense_failures": 8,
+  "dense_window_seconds": 120,
+  "slow_failures": 10,
+  "slow_window_seconds": 1800,
+  "spray_users": 5,
+  "spray_window_seconds": 1800,
+  "success_after_failures": 5,
+  "success_window_seconds": 1800
+}

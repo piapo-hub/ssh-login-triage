@@ -1,0 +1,8 @@
+Dec 21 01:00:00 SRV01 sshd[2000]: Accepted publickey for ansible from 198.51.100.40 port 40000 ssh2
+Dec 21 01:00:15 SRV01 sshd[2001]: Accepted publickey for ansible from 198.51.100.40 port 40001 ssh2
+Dec 21 01:00:30 SRV01 sshd[2002]: Accepted publickey for ansible from 198.51.100.40 port 40002 ssh2
+Dec 21 01:00:45 SRV01 sshd[2003]: Accepted publickey for ansible from 198.51.100.40 port 40003 ssh2
+Dec 21 01:01:00 SRV01 sshd[2004]: Accepted publickey for ansible from 198.51.100.40 port 40004 ssh2
+Dec 21 01:01:15 SRV01 sshd[2005]: Accepted publickey for ansible from 198.51.100.40 port 40005 ssh2
+Dec 21 01:01:30 SRV01 sshd[2006]: Accepted publickey for ansible from 198.51.100.40 port 40006 ssh2
+Dec 21 01:01:45 SRV01 sshd[2007]: Accepted publickey for ansible from 198.51.100.40 port 40007 ssh2

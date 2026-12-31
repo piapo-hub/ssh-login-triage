@@ -1,0 +1,15 @@
+test_bad_json_needs_review (test_triage.TriageTest.test_bad_json_needs_review) ... ok
+test_composite_alert_is_counted (test_triage.TriageTest.test_composite_alert_is_counted) ... ok
+test_dense_count_boundary (test_triage.TriageTest.test_dense_count_boundary) ... ok
+test_dense_window_boundary (test_triage.TriageTest.test_dense_window_boundary) ... ok
+test_duplicate_export_counts_once (test_triage.TriageTest.test_duplicate_export_counts_once) ... ok
+test_filtered_export_gives_note (test_triage.TriageTest.test_filtered_export_gives_note) ... ok
+test_host_name_ignores_case (test_triage.TriageTest.test_host_name_ignores_case) ... ok
+test_invalid_user_pair_counts_once (test_triage.TriageTest.test_invalid_user_pair_counts_once) ... ok
+test_repeated_message_is_expanded (test_triage.TriageTest.test_repeated_message_is_expanded) ... ok
+test_success_before_failures_is_not_r3 (test_triage.TriageTest.test_success_before_failures_is_not_r3) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.066s
+
+OK

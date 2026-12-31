@@ -1,0 +1,28 @@
+Case Expected  Baseline  Actual    Match  Reason
+H1   HIT       ALERT     HIT       yes    R1 密集失敗：120 秒內 8 次 / R2 慢速失敗：1800 秒內 10 次
+H2   HIT       ALERT     HIT       yes    R1 密集失敗：120 秒內 8 次 / R2 慢速失敗：1800 秒內 10 次 / R3 10 次失敗後以 deploy 登入成功
+H3   HIT       SILENT    HIT       yes    R2 慢速失敗：1800 秒內 10 次 / R3 12 次失敗後以 backup 登入成功
+H4   HIT       SILENT    HIT       yes    R1 密集失敗：120 秒內 8 次
+H5   HIT       SILENT    HIT       yes    R4 嘗試多個帳號：1800 秒內 5 個
+H6   HIT       ALERT     HIT       yes    R1 密集失敗：120 秒內 8 次 / R2 慢速失敗：1800 秒內 10 次
+H7   HIT       SILENT    EXCLUDE   NO     失敗 2 次，未達任何門檻
+E1   EXCLUDE   SILENT    EXCLUDE   yes    失敗 2 次，未達任何門檻
+E2   EXCLUDE   ALERT     EXCLUDE   yes    失敗登入在核准範圍：CHG-1021
+E3   EXCLUDE   SILENT    EXCLUDE   yes    失敗 0 次，未達任何門檻
+E4   EXCLUDE   SILENT    HIT       NO     R3 6 次失敗後以 bob 登入成功
+U1   REVIEW    SILENT    REVIEW    yes    缺少來源 IP，無法歸戶或排序
+U2   REVIEW    SILENT    REVIEW    yes    未達門檻，但鄰近收集缺口：SRV01 agent 離線 9 分鐘
+U3   REVIEW    SILENT    REVIEW    yes    缺少含時區的時間，無法歸戶或排序
+U4   REVIEW    ALERT     REVIEW    yes    R1 密集失敗：120 秒內 8 次 / R2 慢速失敗：1800 秒內 10 次 / 核准單 CHG-1021 欄位不完整
+
+應命中而抓到      基準 3/7  本工具 6/7
+應排除卻告警      基準 1/4  本工具 1/4
+資料不足標為補查  基準 不支援  本工具 4/4
+
+R3 門檻敏感度（登入成功前的失敗次數）
+  >= 3: 命中 6/7  誤報 1/4  補查 3/4
+  >= 4: 命中 6/7  誤報 1/4  補查 3/4
+  >= 5: 命中 6/7  誤報 1/4  補查 4/4
+  >= 6: 命中 6/7  誤報 1/4  補查 4/4
+  >= 7: 命中 6/7  誤報 0/4  補查 4/4
+  >= 8: 命中 6/7  誤報 0/4  補查 4/4
