@@ -13,7 +13,7 @@
 ## 環境
 
 - Python 3.11 以上，不需安裝套件。開發時使用 Python 3.14.8、Windows 11。
-- 不需要連上 Wazuh。測試資料是合成的，格式與規則參考 Wazuh v4.14.10（課堂 Lab 使用的版本）。
+- 不需要連上 Wazuh。主要測試資料是合成的，另有一筆課堂 Lab 真實案例 R1；格式與規則參考 Wazuh v4.14.10（課堂 Lab 使用的版本）。
 
 ## 重跑
 
@@ -48,7 +48,7 @@ docker compose exec -T wazuh.manager cp /var/ossec/logs/alerts/alerts.json /tmp/
 docker compose cp wazuh.manager:/tmp/alerts.json ./alerts-full.json
 ```
 
-若匯出檔沒有等級 5 以下的告警，程式會在輸出的 `notes` 提醒。這兩行指令尚未在課堂 Lab 實際執行過。
+若匯出檔沒有等級 5 以下的告警，程式會在輸出的 `notes` 提醒。這兩行指令已在課堂 Lab（Wazuh 4.14.10）實測可用。
 
 ## 資料流
 
@@ -89,4 +89,4 @@ SRV01 /var/log/auth.log → Wazuh agent → Wazuh 規則 → alerts.json
 | `data/real/R1/` | 課堂 Lab 的真實告警 |
 | `docs/evidence/` | 測試輸出與截圖 |
 
-資料中的 IP 都取自文件專用網段（203.0.113.0/24、198.51.100.0/24），帳號與單號皆為虛構。
+合成資料的 IP 都取自文件專用網段（203.0.113.0/24、198.51.100.0/24），帳號與單號皆為虛構。R1 的 172.19.0.x 是課堂 Lab 的容器內部 IP，`alice` 是 Lab 預設帳號，不含密碼。
